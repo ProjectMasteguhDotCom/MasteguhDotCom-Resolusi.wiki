@@ -1,1 +1,1 @@
-Join with me <a href="http://masteguh.epizy.com"> masteguh </a>
+Join with me <a href="http://masteguh.epizy.com" target="_blank"> masteguh </a>
